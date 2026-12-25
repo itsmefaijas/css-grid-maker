@@ -1,0 +1,1 @@
+{ "name": "css-grid-maker", "version": "1.0.0", "private": true, "description": "Visual CSS grid-template-areas layout maker", "scripts": { "test": "node --test" }, "author": "Faijas Thacharakkal", "license": "MIT" }

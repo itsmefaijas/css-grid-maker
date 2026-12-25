@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSS Grid Maker — draw a layout, copy grid-template-areas</title>
+<meta name="description" content="Draw a page layout by painting named areas on a grid, set column and row sizes and gaps, add a stacked mobile layout, and copy CSS grid-template-areas and HTML.">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="top"><h1>CSS Grid Maker</h1><p>Paint your layout, get grid-template-areas</p></header>
+<main>
+<section class="card">
+  <div class="row">
+    <label class="field">Columns<input id="nc" type="number" min="1" max="12" value="3"></label>
+    <label class="field">Rows<input id="nr" type="number" min="1" max="12" value="3"></label>
+    <label class="field">Column gap<input id="cg" value="16px"></label>
+    <label class="field">Row gap<input id="rg" value="16px"></label>
+    <label class="field">Template<select id="tpl"><option value="">Choose…</option></select></label>
+  </div>
+  <div class="tracks" id="colTracks"></div>
+  <div class="tracks" id="rowTracks"></div>
+</section>
+<section class="card">
+  <div class="row">
+    <label class="field">Area name<input id="area" value="header"></label>
+    <div class="chips" id="chips"></div>
+    <button id="erase" type="button">Eraser</button>
+  </div>
+  <div class="board" id="board" aria-label="Layout painter"></div>
+  <p class="note">Click or drag over cells to paint the selected area. Each area must be one solid rectangle.</p>
+  <ul class="error" id="errs"></ul>
+</section>
+<section class="card"><h2>Preview</h2><div class="preview" id="preview"></div></section>
+<section class="card">
+  <div class="row"><label class="field"><span><input id="stack" type="checkbox" checked> Stack areas on small screens</span></label><label class="field">Below (px)<input id="bp" type="number" value="640" min="200" max="1600"></label></div>
+  <h2>CSS</h2><pre id="css"></pre><button class="primary" id="copyCss" type="button">Copy CSS</button>
+  <h2>HTML</h2><pre id="html"></pre><button id="copyHtml" type="button">Copy HTML</button>
+</section>
+</main>
+<footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/css-grid-maker">Source on GitHub</a> · MIT</footer>
+<script src="grid.js"></script><script src="app.js"></script>
+</body></html>
