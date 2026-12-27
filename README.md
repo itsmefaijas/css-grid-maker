@@ -10,9 +10,12 @@ Draw a page layout by painting named areas on a grid, and copy clean `grid-templ
 - Paint areas by clicking or dragging; colour chips for each area; eraser
 - Checks that every area is a solid rectangle with a valid name, like the browser requires
 - Live preview with real CSS grid
-- Templates: holy grail, sidebar, dashboard, landing page, product card
-- Optional media query that stacks areas in order on small screens
-- Copy CSS (with `grid-area` rules) and an HTML skeleton
+- Templates: holy grail, sidebar, dashboard, landing page, blog post, photo gallery, product card
+- Paste existing CSS with `grid-template-areas` to keep editing it
+- Optional media query that stacks areas on small screens, in an order you choose
+- Copy CSS (with `grid-area` rules), an HTML skeleton with real header, nav, main, aside and footer tags, or Tailwind classes
+- Card grid builder: `repeat(auto-fit, minmax(…))` with a live preview
+- Share link
 
 ## Use it in code
 

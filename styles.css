@@ -101,3 +101,11 @@ footer a{color:var(--blue);font-weight:600}
 .preview>div{border-radius:.4rem;display:flex;align-items:center;justify-content:center;font-weight:700;color:#0b1f33;min-height:2rem}
 pre{white-space:pre-wrap;background:rgba(127,127,127,.08);padding:.6rem;border-radius:.4rem;font-size:.85rem}
 .chips{display:flex;flex-wrap:wrap;gap:.3rem}.chips button[aria-pressed=true]{outline:3px solid #0b1f33}
+
+/* v3 features */
+.order { padding-left: 1.4rem; display: grid; gap: .3rem; }
+.order li { display: flex; align-items: center; gap: .4rem; }
+.order .chip { padding: .2rem .6rem; border-radius: 999px; color: #0b1f33; font-weight: 600; min-width: 6rem; }
+.order button { padding: .15rem .5rem; min-height: 0; }
+.agPrev > div { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 1rem; text-align: center; }
+#importCss { min-height: 5rem; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .85rem; }

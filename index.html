@@ -25,6 +25,10 @@
   </div>
   <div class="tracks" id="colTracks"></div>
   <div class="tracks" id="rowTracks"></div>
+  <details><summary>Paste existing CSS to edit it</summary>
+    <label class="field">CSS with grid-template-areas<textarea id="importCss" spellcheck="false" placeholder='grid-template-areas: "header header" "nav main";'></textarea></label>
+    <button id="importBtn" type="button">Load it</button> <span class="note" id="importMsg"></span>
+  </details>
 </section>
 <section class="card">
   <div class="row">
@@ -39,8 +43,21 @@
 <section class="card"><h2>Preview</h2><div class="preview" id="preview"></div></section>
 <section class="card">
   <div class="row"><label class="field"><span><input id="stack" type="checkbox" checked> Stack areas on small screens</span></label><label class="field">Below (px)<input id="bp" type="number" value="640" min="200" max="1600"></label></div>
+  <p class="note">Phone order (top to bottom):</p>
+  <ol class="order" id="order"></ol>
   <h2>CSS</h2><pre id="css"></pre><button class="primary" id="copyCss" type="button">Copy CSS</button>
-  <h2>HTML</h2><pre id="html"></pre><button id="copyHtml" type="button">Copy HTML</button>
+  <button id="share" type="button">Copy share link</button>
+  <h2>HTML</h2>
+  <div class="row"><label class="field"><span><input id="semantic" type="checkbox" checked> Use header, nav, main, aside and footer tags</span></label></div>
+  <pre id="html"></pre><button id="copyHtml" type="button">Copy HTML</button>
+  <h2>Tailwind</h2><pre id="tw"></pre><button id="copyTw" type="button">Copy classes</button>
+</section>
+<section class="card">
+  <h2>Card grid that fits the screen</h2>
+  <p class="note">No areas needed: as many columns as fit, each at least this wide.</p>
+  <div class="row"><label class="field">Smallest card width<input id="agMin" value="220px"></label><label class="field">Gap<input id="agGap" value="16px"></label><label class="field"><span><input id="agFill" type="checkbox"> Keep empty columns (auto-fill)</span></label><label class="field">Cards<input id="agN" type="number" min="1" max="24" value="7"></label></div>
+  <div class="agPrev" id="agPrev"></div>
+  <pre id="agCss"></pre><button id="copyAg" type="button">Copy CSS</button>
 </section>
 </main>
 <footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/css-grid-maker">Source on GitHub</a> · MIT · <a href="https://github.com/itsmefaijas">More projects</a></footer>
